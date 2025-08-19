@@ -25,20 +25,12 @@ Apri lo script dal browser, ad esempio:
 
 https://tuodominio.it/search.php
 
-less
-Copia
-Modifica
-
 Ti troverai davanti a un form in cui inserire la stringa da cercare (es. `tracking_script.tpl`).
 
 Risultato di esempio:
 
 /home/user/public_html/modules/sendinblue/sendinblue.php
 Riga 322: return $this->display(FILE, 'views/templates/front/<span class="highlight">tracking_script.tpl</span>');
-
-yaml
-Copia
-Modifica
 
 ---
 
